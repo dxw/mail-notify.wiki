@@ -12,4 +12,14 @@ The expectation here is that the body of the email is authored in Notify, you ca
 
 Rails previews will be empty because the content is in Notify, you can see the personalisation options in the 'show all headers' dropdown.
 
+## Notify previews
 
+The Notify client can generate a preivew, see:
+
+https://docs.notifications.service.gov.uk/ruby.html#generate-a-preview-template
+
+It looks like we try and use this to set the Rails preview here:
+
+https://github.com/dxw/mail-notify/blob/2018b30d3be6e884803869537026e6457184269b/lib/mail/notify/delivery_method.rb#L20
+
+If this currently works, we should try and replicate in the new version?
