@@ -23,3 +23,7 @@ It looks like we try and use this to set the Rails preview here:
 https://github.com/dxw/mail-notify/blob/2018b30d3be6e884803869537026e6457184269b/lib/mail/notify/delivery_method.rb#L20
 
 If this currently works, we should try and replicate in the new version?
+
+This is the internal template used to generate an email preview - the instance variables help to debug:
+
+https://github.com/rails/rails/blob/main/railties/lib/rails/templates/rails/mailers/email.html.erb
