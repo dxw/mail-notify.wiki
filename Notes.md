@@ -27,3 +27,7 @@ If this currently works, we should try and replicate in the new version?
 This is the internal template used to generate an email preview - the instance variables help to debug:
 
 https://github.com/rails/rails/blob/main/railties/lib/rails/templates/rails/mailers/email.html.erb
+
+The controller that renders the preview and that we have to overide:
+
+https://github.com/rails/rails/blob/main/railties/lib/rails/mailers_controller.rb#L81
