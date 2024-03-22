@@ -7,3 +7,8 @@ By default, mailer previews are only enabled in the Rails development environmen
 In order to use previews you MUST have a Notify API key and the delivery method set to `:notify`. This is because Mail::Notify has to call the API to fetch previews before rendering them.
 
 We recommend using a `Test` API key everywhere except production.
+
+Becuase Mail::Notify fetches the preview from the API, you will see all of the actual content in the preview.
+
+Both plain text version and HTML versions of your mailers are in the preview.
+
