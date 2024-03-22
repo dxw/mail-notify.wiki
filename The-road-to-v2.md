@@ -2,7 +2,8 @@
 
 We've managed to resolve all the issues, using the `preview_interceptors` means we only call Notify when previewing and then when sending.
 
---
+----
+
 Thoughts on what this might look like.
 
 The goal of this gem is broadly to make sending emails from a Rails application via Notify as simple as possible.
