@@ -1,3 +1,5 @@
+**Version 2 Feature!**
+
 ActionMailer lets you preview email in Rails, find out more in the [Rails Guides](https://guides.rubyonrails.org/action_mailer_basics.html#previewing-emails).
 
 Previews are 100% supported in Mail::Notify but it is worth nothing the following recomendations:
