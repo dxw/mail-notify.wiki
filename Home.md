@@ -14,3 +14,4 @@ v2 pre-release checklist:
 - https://github.com/DFE-Digital/dfe-complete-conversions-transfers-and-changes
 - https://github.com/UKGovernmentBEIS/beis-report-official-development-assistance
 - https://github.com/alphagov/search-admin
+- https://github.com/alphagov/publisher
