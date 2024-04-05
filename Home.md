@@ -16,3 +16,7 @@ v2 pre-release checklist:
 - https://github.com/alphagov/search-admin
 - https://github.com/alphagov/publisher
 - https://github.com/unboxed/bops
+
+## List of all Github projects with the dependency:
+
+https://github.com/dxw/mail-notify/network/dependents
