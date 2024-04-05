@@ -15,3 +15,4 @@ v2 pre-release checklist:
 - https://github.com/UKGovernmentBEIS/beis-report-official-development-assistance
 - https://github.com/alphagov/search-admin
 - https://github.com/alphagov/publisher
+- https://github.com/unboxed/bops
