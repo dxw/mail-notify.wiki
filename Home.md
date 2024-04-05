@@ -7,3 +7,7 @@ v2 pre-release checklist:
 - Optional Notify arguments
 - Blank allowed support
 
+## List of services that use the gem:
+
+- https://github.com/alphagov/whitehall
+- https://github.com/DFE-Digital/get-a-teacher-relocation-payment
