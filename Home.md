@@ -1,1 +1,9 @@
-Welcome to the mail-notify wiki!
+v2 pre-release checklist:
+
+- Send mail
+- Use template mail
+- Use view mail
+- Personalisation
+- Optional Notify arguments
+- Blank allowed support
+
