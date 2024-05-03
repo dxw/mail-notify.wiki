@@ -2,7 +2,7 @@ If you're using [Devise](https://github.com/heartcombo/devise), you can overwrit
 
 You should read and understand how to [customise the mailer Devise](https://github.com/heartcombo/devise/wiki/How-To:-Use-custom-mailer) first, but a summary:
 
-Your custom Devise mailer will need to inherit from both NotifyMailer and DeviseMailer, the simplest way to do this is:
+Your custom Devise mailer will need to inherit from both NotifyMailer and Devise::Mailer, the simplest way to do this is:
 
 Have your ApplicationMailer inherit from Notify::Mailer:
 
@@ -27,6 +27,13 @@ class MyCustomDeviseMailer < Devise::Mailer
   def devise_mail(record, action, opts = {}, &block)
     initialize_from_record(record)
     view_mail("NOTIFY_TEMPLATE_ID", headers_for(action, opts))
+  end
+end
+
+class MyCustomDeviseMailer < Devise::Mailer
+  def devise_mail(record, action, opts = {}, &block)
+    initialize_from_record(record)
+    template_mail("NOTIFY_TEMPLATE_ID", headers_for(action, opts))
   end
 end
 ```
