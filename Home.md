@@ -1,4 +1,4 @@
-## Some services and products that use Mail-Notfy:
+## Some services and products that use Mail-Notify:
 
 - [Whitehall: Publishes government content on GOV.UK](https://github.com/alphagov/whitehall)
 - [Get a teacher relocation payment: DfE](https://github.com/DFE-Digital/get-a-teacher-relocation-payment)
